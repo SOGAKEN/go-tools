@@ -1,0 +1,18 @@
+[providers]
+  [providers.aws_bedrock]
+    models = ["anthropic.claude-v2", "anthropic.claude-instant-v1"]
+    prompt = '''Human: Your prompt here
+
+A:'''
+
+  [providers.openai]
+    models = ["gpt-3.5-turbo", "gpt-4"]
+    prompt = "Your prompt here"
+    endpoint = "https://api.openai.com/v1"
+
+  [providers.vertexai_gemini]
+    models = ["gemini-pro"]
+    prompt = "Your prompt here"
+
+[default]
+	providers = ["aws_bedrock", "openai", "vertexai_gemini"]
